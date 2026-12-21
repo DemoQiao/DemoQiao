@@ -174,6 +174,8 @@
   <img src="./assets/contribution-snake.svg" width="100%" alt="GitHub 贡献活动图" />
 </div>
 
+<sub>贡献活动图由 GitHub Actions 每日自动更新。</sub>
+
 ## 🎯 持续探索
 
 - 深入探索 AI 原生应用与智能体产品的工程实践。
