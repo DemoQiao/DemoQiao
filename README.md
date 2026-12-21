@@ -6,7 +6,7 @@
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=专注前端工程化与高质量产品体验;从+Web+到移动端，构建完整应用体验;让+AI+能力真正融入业务场景;持续探索，持续构建，持续交付" alt="动态介绍" />
+  <img src="./assets/dynamic-intro.svg" width="100%" alt="个人技术方向介绍" />
 
   <br/>
 
@@ -171,7 +171,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DemoQiao&bg_color=0D1117&color=C9D1D9&line=38BDF8&point=818CF8&area=true&hide_border=true" width="100%" alt="GitHub 贡献活动图" />
+  <img src="./assets/contribution-snake.svg" width="100%" alt="GitHub 贡献活动图" />
 </div>
 
 ## 🎯 持续探索
