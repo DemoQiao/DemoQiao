@@ -2,8 +2,8 @@ name: 更新 GitHub 贡献活动图
 
 on:
   push:
-    paths:
-      - ".github/workflows/update-contribution-snake.yml"
+    branches:
+      - main
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
