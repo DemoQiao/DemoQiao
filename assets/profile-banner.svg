@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
+  <title id="title">DemoQiao 个人主页横幅</title>
+  <desc id="desc">前端工程师与 AI 应用开发者的深色科技风个人主页横幅</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070D1B"/>
+      <stop offset=".55" stop-color="#101D3A"/>
+      <stop offset="1" stop-color="#11113A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset=".52" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity=".04"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#2563EB" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#93C5FD" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="460" rx="26" fill="url(#bg)"/>
+  <rect width="1600" height="460" rx="26" fill="url(#grid)"/>
+  <ellipse cx="1240" cy="210" rx="390" ry="260" fill="url(#glow)" filter="url(#blur)"/>
+  <ellipse cx="360" cy="430" rx="520" ry="110" fill="#075985" opacity=".18" filter="url(#blur)"/>
+  <path d="M-30 375C250 260 420 480 730 365S1220 250 1640 340" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".9" filter="url(#shadow)"/>
+  <path d="M-30 405C260 290 450 500 770 390S1260 275 1640 365" fill="none" stroke="#2563EB" stroke-width="1.5" opacity=".55"/>
+  <ellipse cx="1240" cy="190" rx="265" ry="94" fill="none" stroke="#38BDF8" stroke-width="2" opacity=".72" transform="rotate(-22 1240 190)"/>
+  <ellipse cx="1240" cy="190" rx="315" ry="128" fill="none" stroke="#818CF8" stroke-width="1.2" opacity=".38" transform="rotate(28 1240 190)"/>
+  <g stroke="#7DD3FC" stroke-width="2" fill="url(#glass)">
+    <path d="M1110 110l80-45 80 45-80 46z M1110 110v92l80 47v-93z M1270 110v92l-80 47v-93z"/>
+    <path d="M1320 190l52-30 52 30-52 30z M1320 190v60l52 30v-60z M1424 190v60l-52 30v-60z"/>
+    <path d="M1005 220l38-22 38 22-38 22z M1005 220v44l38 22v-44z M1081 220v44l-38 22v-44z"/>
+  </g>
+  <g fill="#BAE6FD" opacity=".9">
+    <circle cx="1080" cy="85" r="3"/><circle cx="1390" cy="88" r="2.5"/><circle cx="1470" cy="270" r="3"/>
+    <circle cx="1020" cy="310" r="2"/><circle cx="1290" cy="330" r="2.5"/><circle cx="1510" cy="145" r="2"/>
+  </g>
+  <path d="M120 95h160" stroke="#38BDF8" stroke-width="2" opacity=".75"/>
+  <text x="120" y="205" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="88" font-weight="800" letter-spacing="-2">DemoQiao</text>
+  <text x="124" y="270" fill="#E0F2FE" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="600">前端工程师 · AI 应用开发者</text>
+  <text x="126" y="322" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" letter-spacing="5">WEB  /  MOBILE  /  AI  /  ENGINEERING</text>
+  <text x="124" y="390" fill="#7DD3FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="3">BUILD PRODUCTS  ·  SOLVE PROBLEMS  ·  KEEP EXPLORING</text>
+  <rect x="120" y="115" width="3" height="115" rx="2" fill="url(#accent)"/>
+</svg>
