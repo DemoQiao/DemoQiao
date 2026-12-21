@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="112" viewBox="0 0 900 112" role="img" aria-labelledby="title desc">
+  <title id="title">DemoQiao 动态介绍</title>
+  <desc id="desc">专注前端工程化、跨端应用开发与 AI 产品落地。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111D35"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+  </defs>
+  <rect width="900" height="112" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="898" height="110" rx="15" fill="none" stroke="#334155"/>
+  <circle cx="42" cy="34" r="5" fill="#38BDF8"/><circle cx="60" cy="34" r="5" fill="#818CF8"/><circle cx="78" cy="34" r="5" fill="#2DD4BF"/>
+  <text x="42" y="69" fill="#F8FAFC" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="23" font-weight="700">专注前端工程化与高质量产品体验</text>
+  <text x="42" y="93" fill="#A5B4FC" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" letter-spacing="1.2">WEB · MOBILE · AI · ENGINEERING</text>
+  <path d="M680 80 C720 20 780 100 850 30" fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="850" cy="30" r="5" fill="#38BDF8"/>
+</svg>
