@@ -1,0 +1,32 @@
+name: 更新 GitHub 贡献活动图
+
+on:
+  push:
+    paths:
+      - ".github/workflows/update-contribution-snake.yml"
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 生成贡献活动图
+        uses: Platane/snk@v3
+        with:
+          github_user_name: DemoQiao
+          outputs: |
+            assets/contribution-snake.svg
+
+      - name: 提交更新后的图片
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: 更新 GitHub 贡献活动图"
+          file_pattern: assets/contribution-snake.svg
