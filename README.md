@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080D1B,45:142B55,100:2563EB&text=DemoQiao&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=前端工程师%20%7C%20AI%20应用开发者&descAlignY=60&descSize=20" width="100%" alt="DemoQiao 个人主页横幅" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="DemoQiao 个人主页横幅" />
 
   <br/>
 
